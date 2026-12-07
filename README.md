@@ -2,7 +2,7 @@
 <p align="center"><i>Data enthusiast. I build models, then try to break them.</i></p>
 
 <p align="center">
-  <a href="https://nayeem-agadi.github.io"><img src="https://img.shields.io/badge/site-nayeem--agadi.github.io-0B4F6C?style=flat-square" alt="Website"></a>
+  <a href="https://nayeem-agadi.github.io"><img src="https://img.shields.io/badge/site-nayeem--agadi.github.io-0B4F6C?style=flat-square&cacheSeconds=86400" alt="Website"></a>
   <a href="https://www.linkedin.com/in/mohammed-nayeem-agadi"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
