@@ -1,5 +1,5 @@
 <h2 align="center">Nayeem Agadi</h2>
-<p align="center"><i>Data enthusiast. I build models, then try to break them.</i></p>
+<p align="center"><I>AI & Machine Learning enthusiast. I build models, then try to break them.</i></p>
 
 <p align="center">
   <a href="https://nayeem-agadi.github.io"><img src="badges/site.svg" alt="Website"></a>
