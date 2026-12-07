@@ -15,6 +15,11 @@ nayeem = {
 }
 ```
 
+### Now
+
+- 🟢 Writing up a two-hospital study of how ICU kidney-injury models transfer.
+- 🟢 Building **autolab**, an agentic experiment loop: an AI agent proposes changes to a model, a locked evaluator scores them, and only changes that beat the noise survive.
+
 ### Featured
 
 **[aki-icu-transport](https://github.com/Nayeem-Agadi/aki-icu-transport)** · Does an ICU acute kidney injury model survive a move to a new hospital? Two-way external validation across two US hospital systems (n = 24,648). Ranking transfers; risk calibration breaks; fixing it takes 1,000–2,000 local patients. *Manuscript in preparation.*
