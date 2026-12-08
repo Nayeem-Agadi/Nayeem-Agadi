@@ -2,6 +2,7 @@
 <p align="center"><I>AI & Machine Learning enthusiast. I build models, then try to break them.</i></p>
 
 <p align="center">
+  <a href="https://nayeem-agadi.github.io/paper/"><img src="badges/paper.svg" alt="Read the research paper"></a>
   <a href="https://nayeem-agadi.github.io"><img src="badges/site.svg" alt="Website"></a>
   <a href="https://www.linkedin.com/in/mohammed-nayeem-agadi"><img src="badges/linkedin.svg" alt="LinkedIn"></a>
 </p>
@@ -22,7 +23,7 @@ nayeem = {
 
 ### Featured
 
-**[aki-icu-transport](https://github.com/Nayeem-Agadi/aki-icu-transport)** · Does an ICU acute kidney injury model survive a move to a new hospital? Two-way external validation across two US hospital systems (n = 24,648). Ranking transfers; risk calibration breaks, mostly because AKI rates differ between hospitals. *Manuscript in preparation.*
+**[aki-icu-transport](https://github.com/Nayeem-Agadi/aki-icu-transport)** · Does an ICU acute kidney injury model survive a move to a new hospital? Two-way external validation across two US hospital systems (n = 24,648). Ranking transfers; risk calibration breaks, mostly because AKI rates differ between hospitals. **[Read the paper →](https://nayeem-agadi.github.io/paper/)**
 
 <a href="https://github.com/Nayeem-Agadi/aki-icu-transport"><img src="https://raw.githubusercontent.com/Nayeem-Agadi/aki-icu-transport/main/docs/figures/c18_calibration.png" width="640" alt="Calibration curves before and after local recalibration"></a>
 
