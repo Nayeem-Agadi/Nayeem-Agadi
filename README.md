@@ -22,7 +22,7 @@ nayeem = {
 
 ### Featured
 
-**[aki-icu-transport](https://github.com/Nayeem-Agadi/aki-icu-transport)** · Does an ICU acute kidney injury model survive a move to a new hospital? Two-way external validation across two US hospital systems (n = 24,648). Ranking transfers; risk calibration breaks; fixing it takes 1,000–2,000 local patients. *Manuscript in preparation.*
+**[aki-icu-transport](https://github.com/Nayeem-Agadi/aki-icu-transport)** · Does an ICU acute kidney injury model survive a move to a new hospital? Two-way external validation across two US hospital systems (n = 24,648). Ranking transfers; risk calibration breaks, mostly because AKI rates differ between hospitals. *Manuscript in preparation.*
 
 <a href="https://github.com/Nayeem-Agadi/aki-icu-transport"><img src="https://raw.githubusercontent.com/Nayeem-Agadi/aki-icu-transport/main/docs/figures/c18_calibration.png" width="640" alt="Calibration curves before and after local recalibration"></a>
 
